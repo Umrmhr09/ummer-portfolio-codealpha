@@ -311,12 +311,11 @@ contactForm.addEventListener("submit", (event) => {
 
 
     /*
-        Replace your-email@gmail.com
-        with your real email address.
+     MAIL ID // CONTACT US
     */
 
     window.location.href =
-        `mailto:your-email@gmail.com?subject=${mailSubject}&body=${mailBody}`;
+        `mailto:rubaniummer@gmail.com?subject=${mailSubject}&body=${mailBody}`;
 
 
     formMessage.textContent =
